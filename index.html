@@ -1,0 +1,268 @@
+
+
+Index · HTML
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>fabricio</title>
+<link rel="stylesheet" href="index.css">
+</head>
+<body>
+ 
+<header>
+  <div class="logo">EF</div>
+  <div class="titulo-empresa">
+    <h1>fabricio</h1>
+    <p>Soluções em Gestão de Produtos</p>
+  </div>
+  <div class="header-direita">
+    <button class="botao-tema" id="botaoTema" type="button" onclick="alternarTema()">🌙 Modo Escuro</button>
+  </div>
+</header>
+ 
+<nav>
+  <ul>
+    <li><a href="#cadastro">Cadastro</a></li>
+    <li><a href="#consulta">Produtos</a></li>
+    <li><a href="#sobre">Sobre</a></li>
+  </ul>
+</nav>
+ 
+<main>
+ 
+  <div class="wrap-titulo">
+    <h2 class="titulo-principal">Sistema de Cadastro e Consulta de Produtos</h2>
+  </div>
+ 
+  <section id="cadastro">
+    <h3>📋 Cadastro de Novo Produto</h3>
+    <form action="#" method="post">
+ 
+      <fieldset>
+        <legend>Dados do Produto</legend>
+ 
+        <div class="linha-dupla">
+          <div class="grupo-campo">
+            <label for="nome"><span class="icone-campo">🏷️</span> Nome do Produto</label>
+            <input type="text" id="nome" name="nome" placeholder="Ex: Cadeira de Escritório" required>
+          </div>
+ 
+          <div class="grupo-campo">
+            <label for="categoria"><span class="icone-campo">📂</span> Categoria</label>
+            <select id="categoria" name="categoria" required>
+              <option value="">Selecione...</option>
+              <option value="eletronicos">Eletrônicos</option>
+              <option value="moveis">Móveis</option>
+              <option value="papelaria">Papelaria</option>
+              <option value="limpeza">Limpeza</option>
+              <option value="alimentos">Alimentos</option>
+              <option value="vestuario">Vestuário</option>
+            </select>
+          </div>
+        </div>
+ 
+        <div class="linha-dupla">
+          <div class="grupo-campo">
+            <label for="quantidade"><span class="icone-campo">🔢</span> Quantidade</label>
+            <input type="number" id="quantidade" name="quantidade" min="0" placeholder="0" required>
+          </div>
+ 
+          <div class="grupo-campo">
+            <label for="valor"><span class="icone-campo">💲</span> Valor (R$)</label>
+            <input type="number" id="valor" name="valor" min="0" step="0.01" placeholder="0,00" required>
+          </div>
+ 
+          <div class="grupo-campo">
+            <label for="data"><span class="icone-campo">📅</span> Data de Cadastro</label>
+            <input type="date" id="data" name="data" required>
+          </div>
+        </div>
+ 
+      </fieldset>
+ 
+      <fieldset>
+        <legend>Disponibilidade e Descrição</legend>
+ 
+        <div class="grupo-campo">
+          <label><span class="icone-campo">📦</span> Disponível em Estoque</label>
+          <div class="radios">
+            <label><input type="radio" name="disponivel" value="sim" checked> Sim</label>
+            <label><input type="radio" name="disponivel" value="nao"> Não</label>
+          </div>
+        </div>
+ 
+        <div class="grupo-campo">
+          <label for="descricao"><span class="icone-campo">📝</span> Descrição</label>
+          <textarea id="descricao" name="descricao" placeholder="Detalhes sobre o produto..."></textarea>
+        </div>
+ 
+      </fieldset>
+ 
+      <div class="checkbox-linha">
+        <input type="checkbox" id="termos" name="termos" required>
+        <label for="termos">✅ Aceito os termos de cadastro e uso dos dados</label>
+      </div>
+ 
+      <div class="botoes">
+        <button type="submit" class="btn-enviar">Cadastrar Produto</button>
+        <button type="reset" class="btn-limpar">Limpar Formulário</button>
+      </div>
+ 
+    </form>
+  </section>
+ 
+  <section id="consulta">
+    <h3>📊 Produtos Cadastrados</h3>
+    <div class="tabela-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Nome do Produto</th>
+            <th>Categoria</th>
+            <th>Quantidade</th>
+            <th>Valor (R$)</th>
+            <th>Data de Cadastro</th>
+            <th>Disponível</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>Cadeira Ergonômica</td>
+            <td>Móveis</td>
+            <td>15</td>
+            <td>459,90</td>
+            <td>10/01/2026</td>
+            <td class="disponivel-sim">Sim</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>Mouse Sem Fio</td>
+            <td>Eletrônicos</td>
+            <td>48</td>
+            <td>69,90</td>
+            <td>12/01/2026</td>
+            <td class="disponivel-sim">Sim</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>Caderno Universitário</td>
+            <td>Papelaria</td>
+            <td>120</td>
+            <td>14,50</td>
+            <td>15/01/2026</td>
+            <td class="disponivel-sim">Sim</td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td>Detergente Concentrado</td>
+            <td>Limpeza</td>
+            <td>0</td>
+            <td>5,99</td>
+            <td>18/01/2026</td>
+            <td class="disponivel-nao">Não</td>
+          </tr>
+          <tr>
+            <td>5</td>
+            <td>Fone de Ouvido Bluetooth</td>
+            <td>Eletrônicos</td>
+            <td>32</td>
+            <td>129,90</td>
+            <td>20/01/2026</td>
+            <td class="disponivel-sim">Sim</td>
+          </tr>
+          <tr>
+            <td>6</td>
+            <td>Camiseta Básica</td>
+            <td>Vestuário</td>
+            <td>75</td>
+            <td>39,90</td>
+            <td>22/01/2026</td>
+            <td class="disponivel-sim">Sim</td>
+          </tr>
+          <tr>
+            <td>7</td>
+            <td>Arroz Tipo 1 (5kg)</td>
+            <td>Alimentos</td>
+            <td>60</td>
+            <td>24,90</td>
+            <td>25/01/2026</td>
+            <td class="disponivel-sim">Sim</td>
+          </tr>
+          <tr>
+            <td>8</td>
+            <td>Mesa de Escritório</td>
+            <td>Móveis</td>
+            <td>0</td>
+            <td>389,00</td>
+            <td>28/01/2026</td>
+            <td class="disponivel-nao">Não</td>
+          </tr>
+          <tr>
+            <td>9</td>
+            <td>Caneta Esferográfica (Caixa)</td>
+            <td>Papelaria</td>
+            <td>200</td>
+            <td>18,00</td>
+            <td>30/01/2026</td>
+            <td class="disponivel-sim">Sim</td>
+          </tr>
+          <tr>
+            <td>10</td>
+            <td>Carregador USB-C</td>
+            <td>Eletrônicos</td>
+            <td>54</td>
+            <td>49,90</td>
+            <td>02/02/2026</td>
+            <td class="disponivel-sim">Sim</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="3">Total de Produtos</td>
+            <td>10 itens</td>
+            <td colspan="3">Estoque atualizado em 02/02/2026</td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+  </section>
+ 
+  <section id="sobre">
+    <h3>ℹ️ Sobre o Sistema</h3>
+    <article>
+      <p>O <strong>EstoqueFácil</strong> é um sistema simples de cadastro e consulta de produtos,
+      desenvolvido como Projeto Integrador da disciplina de Programação Front End.
+      Ele permite registrar novos itens através do formulário acima e visualizar
+      todos os produtos já cadastrados na tabela de consulta.</p>
+    </article>
+  </section>
+ 
+</main>
+ 
+<footer>
+  <p class="destaque">Fabricio Thomas de Oliveira</p>
+  <p>Número de chamada: 05 | Turma: 2DS</p>
+  <p>Curso: Programação Front End</p>
+  <p>Ano letivo: 2026</p>
+</footer>
+ 
+<script>
+  function alternarTema(){
+    const body = document.body;
+    const botao = document.getElementById('botaoTema');
+    body.classList.toggle('tema-escuro');
+    if(body.classList.contains('tema-escuro')){
+      botao.textContent = '☀️ Modo Claro';
+    } else {
+      botao.textContent = '🌙 Modo Escuro';
+    }
+  }
+</script>
+ 
+</body>
+</html>
+ 
